@@ -1,48 +1,87 @@
-const header = document.querySelector('.site-header');
-const navToggle = document.querySelector('.nav-toggle');
-const menu = document.querySelector('.menu');
+const header = document.querySelector('[data-header]');
+const navToggle = document.querySelector('[data-nav-toggle]');
+const navMenu = document.querySelector('[data-nav-menu]');
+const slides = Array.from(document.querySelectorAll('.hero-bg'));
+const dots = Array.from(document.querySelectorAll('[data-dots] button'));
+const title = document.querySelector('[data-slide-title]');
+const text = document.querySelector('[data-slide-text]');
+const count = document.querySelector('[data-slide-count]');
+const copy = document.querySelector('.hero-copy');
+const slideData = [
+  ['The Beauty of<br>Flowing Water', 'Premium faucets, shower sets and angle valves prepared for global importers, distributors and project buyers.'],
+  ['Designed for<br>Everyday Living', 'Modern faucet selections for wholesale channels, retail stores and project supply requirements.'],
+  ['Details Make<br>the Difference', 'Angle valves and water-control fittings presented with clean technical detail and fast RFQ access.']
+];
+let current = 0;
+let timer;
 
-window.addEventListener('scroll', () => {
-  if (header) header.classList.toggle('solid', window.scrollY > 30);
-});
+function setHeader() {
+  if (header) header.classList.toggle('scrolled', window.scrollY > 60);
+}
 
-if (navToggle && menu) {
+function showSlide(index) {
+  current = (index + slides.length) % slides.length;
+  slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+  dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
+  if (title && text && count) {
+    title.innerHTML = slideData[current][0];
+    text.textContent = slideData[current][1];
+    count.textContent = `0${current + 1} / 03`;
+  }
+  if (copy) {
+    copy.classList.remove('in');
+    void copy.offsetWidth;
+    copy.classList.add('in');
+  }
+}
+
+function restartTimer() {
+  window.clearInterval(timer);
+  timer = window.setInterval(() => showSlide(current + 1), 6200);
+}
+
+window.addEventListener('scroll', setHeader, { passive: true });
+setHeader();
+
+if (navToggle && navMenu) {
   navToggle.addEventListener('click', () => {
-    const open = menu.classList.toggle('open');
+    const open = navMenu.classList.toggle('open');
     navToggle.setAttribute('aria-expanded', String(open));
     document.body.classList.toggle('menu-open', open);
   });
-
-  menu.querySelectorAll('a').forEach((link) => {
+  navMenu.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
-      menu.classList.remove('open');
+      navMenu.classList.remove('open');
       navToggle.setAttribute('aria-expanded', 'false');
       document.body.classList.remove('menu-open');
     });
   });
 }
 
-document.querySelectorAll('[data-rfq-form]').forEach((form) => {
-  const status = document.createElement('p');
-  status.className = 'form-status';
-  status.setAttribute('role', 'status');
-  form.appendChild(status);
-
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const data = new FormData(form);
-    const body = [
-      `Name: ${data.get('name') || ''}`,
-      `Email: ${data.get('email') || ''}`,
-      `Market: ${data.get('market') || ''}`,
-      `Product: ${data.get('product') || ''}`,
-      '',
-      data.get('message') || ''
-    ].join('\n');
-    const subject = 'RFQ from BaoHong website';
-    const mailto = `mailto:bhwy888888@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    const whatsapp = `https://wa.me/8613788862482?text=${encodeURIComponent(`${subject}\n${body}`)}`;
-    status.innerHTML = `Your RFQ is ready. If your email app does not open, <a href="${whatsapp}" target="_blank" rel="noopener">send it by WhatsApp</a> or email <a href="mailto:bhwy888888@gmail.com">bhwy888888@gmail.com</a>.`;
-    window.location.href = mailto;
+document.querySelector('[data-next]')?.addEventListener('click', () => {
+  showSlide(current + 1);
+  restartTimer();
+});
+document.querySelector('[data-prev]')?.addEventListener('click', () => {
+  showSlide(current - 1);
+  restartTimer();
+});
+dots.forEach((dot, i) => {
+  dot.addEventListener('click', () => {
+    showSlide(i);
+    restartTimer();
   });
 });
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
+showSlide(0);
+restartTimer();

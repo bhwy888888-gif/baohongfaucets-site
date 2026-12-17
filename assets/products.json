@@ -1,0 +1,596 @@
+{
+  "kitchen-faucets": [
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-01.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-01-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/0ec84a7aed4cae9b36fb3b61cebbaa27.jpg",
+      "w": 750,
+      "h": 750
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-02.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-02-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/1161333bdec3677a03780867575986b1.jpg",
+      "w": 1024,
+      "h": 1236
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-03.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-03-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/11dbafe11708df727a8e5927a365b9ff.jpg",
+      "w": 1280,
+      "h": 1874
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-04.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-04-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/1baa691ad2fa8988924e167394501bcf.jpg",
+      "w": 987,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-05.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-05-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/1c0629f85f1e867fdf00c75960665cb1.jpg",
+      "w": 700,
+      "h": 1067
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-06.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-06-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/1d54984700cc65edf29f07bbb080290d.jpg",
+      "w": 1008,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-07.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-07-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/1fed5ef687ca4655e9de74c7b9fb9931.jpg",
+      "w": 700,
+      "h": 882
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-08.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-08-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/29e374f9214c57be2f21f6308f9657f1.jpg",
+      "w": 1279,
+      "h": 1330
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-09.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-09-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/29f548ca411c7fb43be1062ca2a31a11.jpg",
+      "w": 946,
+      "h": 946
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-10.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-10-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/2cc76ca063984f36e1b1db16150d1d7e.jpg",
+      "w": 1280,
+      "h": 1312
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-11.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-11-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/2e1c872050d376804d13678aa6175b2f.jpg",
+      "w": 990,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-12.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-12-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/38203e230bf97c8f11a58f530f786c6f.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-13.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-13-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/3bcf21c1d0add2be9ef45b3891f0105e.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-14.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-14-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/41aaa2f083b4da49bab8147de64387a9.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-15.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-15-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/5335a351412f29f9f831034c806b0f06.jpg",
+      "w": 1279,
+      "h": 1464
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-16.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-16-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/572cc069fc9f8649fda0bd9868b2256b.jpg",
+      "w": 1280,
+      "h": 1302
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-17.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-17-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/5f5be1bbb317ab3a58c765e7d943f0b1.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-18.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-18-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/65157d3ec3981e86057070b5a56cf111.jpg",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-19.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-19-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/6a1318cb14bc4555c35afea5578178ed.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-20.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-20-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/762755aea9d4d414ca7dedd26cfcb06d.jpg",
+      "w": 700,
+      "h": 1044
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-21.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-21-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/76d1f575e100fc656a7e2f2e737225d6.jpg",
+      "w": 1280,
+      "h": 1420
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-22.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-22-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/8317ffc92d9332375e04883096f69300.jpg",
+      "w": 1279,
+      "h": 1498
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-23.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-23-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/92cccc58562e5eac7890b2a88c941be4.jpg",
+      "w": 1280,
+      "h": 1630
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-24.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-24-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/9a2dcbe24987a45b9a399d8c09c94233.jpg",
+      "w": 965,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-25.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-25-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/9b4adbb45031af72d4d1e2ac1afaedfe.jpg",
+      "w": 1004,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-26.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-26-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/a0226f528c502ba9fa5ad5660fd8b2ee.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-27.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-27-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/a06e0188a7c8235b1ec1bcf1e899630a.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-28.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-28-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/a293b2af06214a0c6fafe0b73345fb46.jpg",
+      "w": 1280,
+      "h": 1706
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-29.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-29-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/a588ac9ff921526cb118d1f14176b624.jpg",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-30.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-30-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/a63e9de5fdc77a975eb67ca80eb05718.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-31.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-31-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/a8ee6394dcdf6ef06910655c1909a29a.jpg",
+      "w": 1280,
+      "h": 1706
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-32.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-32-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/ad2fab4ceac607215ad423f06a0d3a81.jpg",
+      "w": 945,
+      "h": 940
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-33.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-33-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/aed25a99cfa7fcbf20e7f7e9a864c999.jpg",
+      "w": 1080,
+      "h": 1542
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-34.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-34-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/b7f91f056fcf510ffb4cf6e7073bcc93.jpg",
+      "w": 1024,
+      "h": 1366
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-35.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-35-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/c7ef31d7d72634a5da31e894789d3d51.jpg",
+      "w": 1008,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-36.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-36-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/d34b6b7d9ab20ebab811afd7ce4106c3.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-37.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-37-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/d75cc6fe4d41de91b097e1bbb31e48a8.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-38.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-38-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/e451cc0964ead37f03fce9160b48798c.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-39.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-39-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/e5381bc8d00297898a6b210d0c9c3dd5.jpg",
+      "w": 1280,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-40.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-40-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/eaa4c01e55bd15aacc2849c92b4fb28e.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-41.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-41-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/eeb9afa2156ddcbe8c56fb9f592b0ae1.jpg",
+      "w": 1170,
+      "h": 1170
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-42.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-42-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/f0949caa9027068f7280d6e59e3c40c8.jpg",
+      "w": 1280,
+      "h": 1894
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-43.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-43-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/f5709d72263cfc594759784ff82a79b0.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-44.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-44-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/f57d802ba9989ed8baeec6a3a52002be.jpg",
+      "w": 1280,
+      "h": 1373
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-45.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-45-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/fa12f5b4788c17e85729f685db65bbe1.jpg",
+      "w": 604,
+      "h": 765
+    },
+    {
+      "file": "assets/product-images/kitchen-faucets/kitchen-faucets-46.webp",
+      "thumb": "assets/product-images/kitchen-faucets/kitchen-faucets-46-thumb.webp",
+      "source": "product-source-unpacked/kitchen/菜盆龙头/fcd94aec7f47cc83660d8bad19b1c95c.jpg",
+      "w": 1280,
+      "h": 1440
+    }
+  ],
+  "basin-faucets": [
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-01.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-01-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/02e2f0cbb3643eb2f08f5e4a0b8a715e.jpg",
+      "w": 1299,
+      "h": 1279
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-02.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-02-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/0766eef56b1659f5fc5da62f6667a5a9.jpg",
+      "w": 1728,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-03.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-03-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/07d25610d5fd7be57f8b268e2581c67e.jpg",
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-04.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-04-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/1772626779c88f44e94f10ba81414b8d.jpg",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-05.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-05-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/1b2e597a7a825c14b6a9581a3476a578.jpg",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-06.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-06-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/2dd3fe9b9bb88108320811e10f8e76ec.jpg",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-07.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-07-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/30be1d34eaf1ae40915e9e3e4fdd31d3.jpg",
+      "w": 1280,
+      "h": 1364
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-08.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-08-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/33d5f9443ef789fac461823004e1ede5.jpg",
+      "w": 1080,
+      "h": 1140
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-09.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-09-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/43067e45b4ee591a681de580a264b705.jpg",
+      "w": 1280,
+      "h": 1301
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-10.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-10-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/4d93e2efd67b1950e95dcf245fdf0458.jpg",
+      "w": 1280,
+      "h": 1359
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-11.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-11-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/5ab5a3feece34bea69b5964237c26b90.jpg",
+      "w": 1280,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-12.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-12-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/77fdb5f33a8c234340d478186cb73fa2.jpg",
+      "w": 1279,
+      "h": 1395
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-13.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-13-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/82c42fed4b5331d7c0bfea9258cfef90.jpg",
+      "w": 1108,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-14.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-14-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/8537dca81a3fc2f7afde359a56a3cbc5.jpg",
+      "w": 1280,
+      "h": 1532
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-15.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-15-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/89164345484e7296013c338fe07f744a.jpg",
+      "w": 2048,
+      "h": 2048
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-16.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-16-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/8ac7a2b4910f32489bc95164a56e6468.jpg",
+      "w": 1280,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-17.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-17-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/8d018263663b7990d90743be3cbca4a2.png",
+      "w": 516,
+      "h": 511
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-18.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-18-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/931ed061d8eee6bd69d101332ca192e4.jpg",
+      "w": 960,
+      "h": 1136
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-19.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-19-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/95b486d8e6f78e6e5cb2eab921528c67.jpg",
+      "w": 1280,
+      "h": 1356
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-20.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-20-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/95fffa47c4e5f5c9470e1cbda2d30849.jpg",
+      "w": 1080,
+      "h": 1198
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-21.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-21-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/a13f8c2592f58ac98cce3933e216aa4b.jpg",
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-22.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-22-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/a9005f03df0752e1317d1341344cb4c4.jpg",
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-23.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-23-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/b137e9a46147a1571e6b1fee47c706f3.jpg",
+      "w": 1244,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-24.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-24-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/cb924c0a8b026a41cb651deebd1e2044.jpg",
+      "w": 1280,
+      "h": 1280
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-25.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-25-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/cd7b66a6a637bb2ce7b4be17256cec20.jpg",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-26.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-26-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/ce84e5bd713f6344bc016558799de4e3.jpg",
+      "w": 1280,
+      "h": 1412
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-27.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-27-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/cfed0277d5eee24e517884a8440c4294.jpg",
+      "w": 1728,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-28.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-28-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/e779dd1ef5740196aa40dfb4a9736a78.jpg",
+      "w": 700,
+      "h": 700
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-29.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-29-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/f2e0cbc6b6a72bc246b84d9d92d88e8a.jpg",
+      "w": 1284,
+      "h": 1080
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-30.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-30-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/f6f162db235447109b66f2f5e445905b.jpg",
+      "w": 2048,
+      "h": 2048
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-31.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-31-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/f8d4a0d387c7a423deff0c53fd57fab2.jpg",
+      "w": 1280,
+      "h": 1359
+    },
+    {
+      "file": "assets/product-images/basin-faucets/basin-faucets-32.webp",
+      "thumb": "assets/product-images/basin-faucets/basin-faucets-32-thumb.webp",
+      "source": "product-source-unpacked/basin/面盆龙头/ffc4099f8c9e89a3ba638a4e8784f61b.jpg",
+      "w": 1313,
+      "h": 1280
+    }
+  ],
+  "angle-valves": [
+    {
+      "file": "assets/product-images/angle-valves/angle-valves-01.webp",
+      "thumb": "assets/product-images/angle-valves/angle-valves-01-thumb.webp",
+      "source": "product-source-unpacked/angle-valves/角阀/1334dfc967fe12c6934a3cdfd83c8dc4.jpg",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "file": "assets/product-images/angle-valves/angle-valves-02.webp",
+      "thumb": "assets/product-images/angle-valves/angle-valves-02-thumb.webp",
+      "source": "product-source-unpacked/angle-valves/角阀/499dee09fec20d0bce9d3f5472882778.jpg",
+      "w": 1440,
+      "h": 1239
+    },
+    {
+      "file": "assets/product-images/angle-valves/angle-valves-03.webp",
+      "thumb": "assets/product-images/angle-valves/angle-valves-03-thumb.webp",
+      "source": "product-source-unpacked/angle-valves/角阀/a78113ebeb71e693b8234743a15433a2.jpg",
+      "w": 750,
+      "h": 750
+    },
+    {
+      "file": "assets/product-images/angle-valves/angle-valves-04.webp",
+      "thumb": "assets/product-images/angle-valves/angle-valves-04-thumb.webp",
+      "source": "product-source-unpacked/angle-valves/角阀/cb4164254b81865f8795b4ae4030d9b5.jpg",
+      "w": 1080,
+      "h": 1390
+    },
+    {
+      "file": "assets/product-images/angle-valves/angle-valves-05.webp",
+      "thumb": "assets/product-images/angle-valves/angle-valves-05-thumb.webp",
+      "source": "product-source-unpacked/angle-valves/角阀/cd6fbf6e0c2c25664c3b81a8484bfeeb.jpg",
+      "w": 1440,
+      "h": 1144
+    },
+    {
+      "file": "assets/product-images/angle-valves/angle-valves-06.webp",
+      "thumb": "assets/product-images/angle-valves/angle-valves-06-thumb.webp",
+      "source": "product-source-unpacked/angle-valves/角阀/ce1382339d941c76b95adcdfd1bb303c.jpg",
+      "w": 1080,
+      "h": 1434
+    }
+  ]
+}
