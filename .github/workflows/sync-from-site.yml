@@ -10,12 +10,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch files from Pages deployment
         run: |
-          set -eu
+          set -u
           BASE="https://baohongfaucets-site.pages.dev"
-          MANIFEST="404.html _headers about.html assets/script.js assets/styles.css contact.html faq.html favicon.svg index.html knowledge.html lang/ar.html lang/es.html lang/ru.html lang/zh.html llms.txt privacy.html products.html robots.txt sitemap.xml assets/images/faucet-premium.webp assets/images/hero-land-style.webp assets/images/market-africa.webp assets/images/market-sea.webp assets/images/market-south-america.webp assets/images/shower-premium.webp assets/images/showroom.webp assets/images/valve-premium.webp"
+          MANIFEST="404.html about.html assets/script.js assets/styles.css contact.html faq.html favicon.svg index.html knowledge.html lang/ar.html lang/es.html lang/ru.html lang/zh.html llms.txt privacy.html products.html robots.txt sitemap.xml assets/images/faucet-premium.webp assets/images/hero-land-style.webp assets/images/market-africa.webp assets/images/market-sea.webp assets/images/market-south-america.webp assets/images/shower-premium.webp assets/images/showroom.webp assets/images/valve-premium.webp"
           for f in $MANIFEST; do
             mkdir -p "$(dirname "$f")"
-            curl -fsSL "$BASE/$f" -o "$f"
+            if curl -fsSL "$BASE/$f" -o "$f"; then echo "fetched $f"; else rm -f "$f"; echo "skip $f"; fi
           done
       - name: Commit changes
         run: |
